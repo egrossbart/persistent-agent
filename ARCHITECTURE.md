@@ -37,8 +37,8 @@ the name has not been given yet. It is addressed as "agent" and speaks English.
 
 **DB scope:** `DEFAULT_AGENT_ID` (default `agent`) — all memories, KG triples, checkpoints.
 
-**Branding:** `cha0skvlt` is the author handle and `piniq` is the studio. They appear in the
-launchd labels (`cha0skvlt.persistent-agent.api`, `cha0skvlt.persistent-agent.heart`), the
+**Branding:** `egrossbart` is the author handle and `piniq` is the studio. They appear in the
+launchd labels (`egrossbart.persistent-agent.api`, `egrossbart.persistent-agent.heart`), the
 SearXNG LaunchAgent (`ai.piniq.searxng`), and the license notice. They are intentional and are
 not personal-data leaks.
 
@@ -1676,7 +1676,7 @@ persistent-agent/
 ├── db_schema.sql            # fresh-DB snapshot (= alembic head); prefer migrate
 ├── start.sh                 # REPL launcher
 ├── alembic/
-├── launchd/                 # cha0skvlt.persistent-agent.{api,heart}.plist (macOS)
+├── launchd/                 # egrossbart.persistent-agent.{api,heart}.plist (macOS)
 ├── systemd/                 # persistent-agent-{api,heart}.service (Linux)
 ├── prompts/agent/           # system_prompt.yml
 ├── prompts/_local/          # gitignored experiments

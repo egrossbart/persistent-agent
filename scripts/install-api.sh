@@ -4,8 +4,8 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
-PLIST_SRC="$REPO_ROOT/launchd/cha0skvlt.persistent-agent.api.plist"
-PLIST_DEST="$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.api.plist"
+PLIST_SRC="$REPO_ROOT/launchd/egrossbart.persistent-agent.api.plist"
+PLIST_DEST="$HOME/Library/LaunchAgents/egrossbart.persistent-agent.api.plist"
 LOG_PATH="$HOME/Library/Logs/agent-api.log"
 LAUNCH_AGENTS_DIR="$HOME/Library/LaunchAgents"
 
@@ -43,7 +43,7 @@ echo "WorkingDirectory: $REPO_ROOT"
 echo "Log: $LOG_PATH"
 
 # Unload if already loaded (idempotent reinstall).
-if launchctl list | grep -q "cha0skvlt.persistent-agent.api" 2>/dev/null; then
+if launchctl list | grep -q "egrossbart.persistent-agent.api" 2>/dev/null; then
     echo "Unloading existing api service..."
     launchctl unload -w "$PLIST_DEST" 2>/dev/null || true
 fi
@@ -52,8 +52,8 @@ launchctl load -w "$PLIST_DEST"
 echo "API daemon loaded."
 
 sleep 2
-if launchctl list | grep -q "cha0skvlt.persistent-agent.api"; then
-    echo "OK: $(launchctl list | grep cha0skvlt.persistent-agent.api)"
+if launchctl list | grep -q "egrossbart.persistent-agent.api"; then
+    echo "OK: $(launchctl list | grep egrossbart.persistent-agent.api)"
 else
     echo "WARNING: service not visible in launchctl list yet (may still be starting)."
     echo "Check log: tail -20 $LOG_PATH"

@@ -10,7 +10,7 @@ the operator controls the host, the database, and the model runtime.
 
 Do not open a public issue for a security problem.
 
-Report privately to **cha0skvlt** through GitHub Security Advisories on this repository
+Report privately to **egrossbart** through GitHub Security Advisories on this repository
 (`Security` → `Report a vulnerability`). Include:
 
 - affected version or commit,

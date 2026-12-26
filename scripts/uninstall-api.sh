@@ -2,7 +2,7 @@
 # Uninstall the persistent-agent API daemon (ARCH-daemon).
 set -euo pipefail
 
-PLIST_DEST="$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.api.plist"
+PLIST_DEST="$HOME/Library/LaunchAgents/egrossbart.persistent-agent.api.plist"
 
 if [ ! -f "$PLIST_DEST" ]; then
     echo "Plist not found at $PLIST_DEST — nothing to uninstall."

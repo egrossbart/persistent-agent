@@ -4,8 +4,8 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
-PLIST_SRC="$REPO_ROOT/launchd/cha0skvlt.persistent-agent.heart.plist"
-PLIST_DEST="$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.heart.plist"
+PLIST_SRC="$REPO_ROOT/launchd/egrossbart.persistent-agent.heart.plist"
+PLIST_DEST="$HOME/Library/LaunchAgents/egrossbart.persistent-agent.heart.plist"
 LOG_PATH="$HOME/Library/Logs/agent-heart.log"
 LAUNCH_AGENTS_DIR="$HOME/Library/LaunchAgents"
 
@@ -71,7 +71,7 @@ echo "Program: $VENV_PYTHON -m src.heart.heartbeat"
 echo "WorkingDirectory: $REPO_ROOT"
 
 # Unload if already loaded (idempotent reinstall).
-if launchctl list | grep -q "cha0skvlt.persistent-agent.heart" 2>/dev/null; then
+if launchctl list | grep -q "egrossbart.persistent-agent.heart" 2>/dev/null; then
     echo "Unloading existing heart service..."
     launchctl unload -w "$PLIST_DEST" 2>/dev/null || true
 fi
@@ -80,8 +80,8 @@ launchctl load -w "$PLIST_DEST"
 echo "Heart daemon loaded."
 
 sleep 2
-if launchctl list | grep -q "cha0skvlt.persistent-agent.heart"; then
-    echo "OK: $(launchctl list | grep cha0skvlt.persistent-agent.heart)"
+if launchctl list | grep -q "egrossbart.persistent-agent.heart"; then
+    echo "OK: $(launchctl list | grep egrossbart.persistent-agent.heart)"
 else
     echo "WARNING: service not visible in launchctl list yet (may still be starting)."
     echo "Check log: tail -20 $LOG_PATH"

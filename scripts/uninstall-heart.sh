@@ -2,7 +2,7 @@
 # Uninstall the persistent-agent heart daemon.
 set -euo pipefail
 
-PLIST_DEST="$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.heart.plist"
+PLIST_DEST="$HOME/Library/LaunchAgents/egrossbart.persistent-agent.heart.plist"
 
 if [ ! -f "$PLIST_DEST" ]; then
     echo "Plist not found at $PLIST_DEST — nothing to uninstall."

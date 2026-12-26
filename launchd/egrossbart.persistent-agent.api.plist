@@ -10,7 +10,7 @@
 <plist version="1.0">
 <dict>
     <key>Label</key>
-    <string>cha0skvlt.persistent-agent.api</string>
+    <string>egrossbart.persistent-agent.api</string>
 
     <key>ProgramArguments</key>
     <array>
