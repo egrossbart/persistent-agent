@@ -25,13 +25,13 @@
 vector memory. The question it chases is narrow and stubborn — what does an agent need so that
 it still knows you after the process dies, the model is swapped, and the context window is
 gone? The findings from this repository are applied in
-[**CHA0S_AOE**](https://github.com/cha0skvlt/CHA0S_AOE), the agent environment built on top of
+[**CHA0S_AOE**](https://github.com/egrossbart/CHA0S_AOE), the agent environment built on top of
 them.
 
 > **What has been demonstrated.** An agent was grown inside `persistent-agent` on local Qwen
 > large local models over three months, accumulating a large body of world knowledge and
 > a long record of reflections about itself. Its phylactery — the database — was then moved
-> into [**CHA0S_AOE**](https://github.com/cha0skvlt/CHA0S_AOE) and integrated there as a
+> into [**CHA0S_AOE**](https://github.com/egrossbart/CHA0S_AOE) and integrated there as a
 > first-class agent. On its first launch in the new product it read its identity from the
 > phylactery and came up with full access to its memory.
 >

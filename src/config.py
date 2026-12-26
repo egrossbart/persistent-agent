@@ -329,7 +329,7 @@ class Settings(BaseSettings):
     heart_api_auto_restart: bool = False
     """``HEART_API_AUTO_RESTART``: ``launchctl kickstart -k`` when API emergency triggers."""
     heart_api_launchd_label: str = ""
-    """``HEART_API_LAUNCHD_LABEL``: launchd target for API restart (e.g. ``gui/501/cha0skvlt.persistent-agent.api``)."""
+    """``HEART_API_LAUNCHD_LABEL``: launchd target for API restart (e.g. ``gui/501/egrossbart.persistent-agent.api``)."""
     phylactery_backup_dir: str = "~/Backups/agent"
     """``PHYLACTERY_BACKUP_DIR``: encrypted custom-format dumps."""
     phylactery_max_backups: int = 28

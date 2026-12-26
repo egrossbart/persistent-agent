@@ -97,7 +97,7 @@ daemon-status: ## launchctl snapshot (api + heart + brew)
 	@echo "=== postgres/ollama ===" && brew services list | grep -E "postgresql|ollama" || echo "(check brew)"
 
 daemon-restart: ## kickstart api (reinstall plist on failure)
-	@launchctl kickstart -k "gui/$$(id -u)/cha0skvlt.persistent-agent.api" || $(MAKE) api-uninstall api-install
+	@launchctl kickstart -k "gui/$$(id -u)/egrossbart.persistent-agent.api" || $(MAKE) api-uninstall api-install
 	@echo "api restarted"
 
 ##@ Daemon (systemd, Linux)
@@ -118,10 +118,10 @@ sleep: ## Stop API+Heart; unload Ollama models (free GPU/RAM)
 	bash scripts/sleep.sh
 
 wake: ## Reload API+Heart from existing launchd plists (after sleep)
-	@plist="$$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.api.plist"; \
+	@plist="$$HOME/Library/LaunchAgents/egrossbart.persistent-agent.api.plist"; \
 	if [[ -f "$$plist" ]]; then launchctl load -w "$$plist" && echo "API loaded."; \
 	else echo "No API plist — run: make api-install"; fi
-	@plist="$$HOME/Library/LaunchAgents/cha0skvlt.persistent-agent.heart.plist"; \
+	@plist="$$HOME/Library/LaunchAgents/egrossbart.persistent-agent.heart.plist"; \
 	if [[ -f "$$plist" ]]; then launchctl load -w "$$plist" && echo "Heart loaded."; \
 	else echo "No heart plist — run: make heart-install"; fi
 

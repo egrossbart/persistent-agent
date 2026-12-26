@@ -23,8 +23,8 @@ stop_launchd() {
 
 echo "=== Agent sleep — releasing resources ==="
 
-stop_launchd "cha0skvlt.persistent-agent.api"
-stop_launchd "cha0skvlt.persistent-agent.heart"
+stop_launchd "egrossbart.persistent-agent.api"
+stop_launchd "egrossbart.persistent-agent.heart"
 
 pkill -f "uvicorn.run('src.api.app:app'" 2>/dev/null || true
 pkill -f "src.heart.heartbeat" 2>/dev/null || true
@@ -58,6 +58,6 @@ fi
 
 echo ""
 echo "Agent asleep."
-echo "  Wake API:  make api-install   (or: launchctl load -w ~/Library/LaunchAgents/cha0skvlt.persistent-agent.api.plist)"
+echo "  Wake API:  make api-install   (or: launchctl load -w ~/Library/LaunchAgents/egrossbart.persistent-agent.api.plist)"
 echo "  Wake heart: make heart-install"
 echo "  Full stack: make daemon-install"
